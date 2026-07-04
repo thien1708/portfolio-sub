@@ -1,0 +1,17 @@
+<section id="projects" class="projects">
+  <p class="section-tag">Dự án</p>
+  <h2>Các dự án doanh nghiệp đã tham gia triển khai</h2>
+
+  <div class="grid">
+    <article class="card" *ngFor="let project of projects">
+      <p class="period">{{ project.period }}</p>
+      <h3>{{ project.name }}</h3>
+      <ul>
+        <li *ngFor="let point of project.points">{{ point }}</li>
+      </ul>
+      <div class="tech">
+        <span *ngFor="let t of project.tech">{{ t }}</span>
+      </div>
+    </article>
+  </div>
+</section>

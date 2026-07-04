@@ -1,0 +1,49 @@
+:host {
+  display: block;
+}
+
+.contact {
+  padding-bottom: 10vh !important;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 60px;
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 24px -14px rgba(139, 127, 209, 0.5);
+  }
+}
+
+.primary {
+  background: linear-gradient(120deg, var(--sky), var(--violet-deep));
+  color: #fff;
+  border-color: transparent;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}

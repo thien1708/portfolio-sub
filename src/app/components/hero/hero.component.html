@@ -1,0 +1,33 @@
+<section id="hero" class="hero">
+  <p class="eyebrow reveal-item">// software-development-engineer</p>
+
+  <h1 class="reveal-item">
+    Trần Vũ Thiện
+  </h1>
+
+  <p class="role reveal-item">
+    Xây dựng backend, ETL và các hệ thống phân tán —
+    <span>Java Spring Boot · Angular · Oracle</span>
+  </p>
+
+  <p class="objective reveal-item">
+    Kỹ sư phần mềm với kinh nghiệm phát triển ứng dụng web bằng Java Spring Boot, Angular và Oracle/MySQL,
+    làm việc trong môi trường doanh nghiệp, xử lý dữ liệu ETL và tối ưu truy vấn SQL. Đang hướng tới con đường
+    Full-Stack Developer / Distributed Systems Engineer.
+  </p>
+
+  <div class="tags reveal-item">
+    <span class="tag" *ngFor="let tag of stackTags">{{ tag }}</span>
+  </div>
+
+  <div class="actions reveal-item">
+    <button type="button" class="btn btn-primary" (click)="scrollToProjects()">Xem dự án</button>
+    <button type="button" class="btn btn-ghost" (click)="scrollToContact()">Liên hệ</button>
+  </div>
+
+  <div class="meta reveal-item">
+    <span>📍 Hà Nội</span>
+    <span>✉ tranvuthien1708&#64;gmail.com</span>
+    <span>📞 0348 741 230</span>
+  </div>
+</section>

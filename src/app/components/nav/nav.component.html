@@ -1,0 +1,24 @@
+<button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen" aria-label="Mở menu điều hướng">
+  <span></span><span></span><span></span>
+</button>
+
+<nav class="pipeline" [class.open]="menuOpen" aria-label="Điều hướng theo pipeline">
+  <div class="rail">
+    <div class="rail-fill" [style.height.%]="progress"></div>
+    <div class="rail-pulse" [style.top.%]="progress"></div>
+  </div>
+
+  <ul>
+    <li *ngFor="let stage of stages">
+      <button
+        type="button"
+        class="node"
+        [class.active]="activeStage === stage.id"
+        (click)="scrollTo(stage.id)"
+      >
+        <span class="dot"></span>
+        <span class="label">{{ stage.label }}</span>
+      </button>
+    </li>
+  </ul>
+</nav>

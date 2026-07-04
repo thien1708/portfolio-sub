@@ -1,0 +1,20 @@
+<section id="experience" class="experience">
+  <p class="section-tag">Kinh nghiệm</p>
+  <h2>Từng chặng đường, gắn với một mảng công nghệ cụ thể</h2>
+
+  <div class="timeline">
+    <article class="job" *ngFor="let job of jobs">
+      <div class="marker"><span class="node"></span></div>
+      <div class="job-body">
+        <div class="job-head">
+          <h3>{{ job.company }}</h3>
+          <span class="period">{{ job.period }}</span>
+        </div>
+        <p class="role">{{ job.role }}</p>
+        <ul>
+          <li *ngFor="let point of job.points">{{ point }}</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
